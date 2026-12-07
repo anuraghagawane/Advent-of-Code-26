@@ -1,7 +1,7 @@
 use std::{cmp::Reverse, collections::HashMap, error::Error, fs};
 
 fn main() -> Result<(), Box<dyn Error>> {
-    let content = fs::read_to_string("./src/d1.txt")?;
+    let content = fs::read_to_string("./inputs/day1.txt")?;
 
     let counts: Vec<u32> = content.lines().map(|x| x.parse::<u32>().unwrap()).collect();
     let mut map: HashMap<u32, u32> = HashMap::new();
